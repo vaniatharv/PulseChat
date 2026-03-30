@@ -1,0 +1,21 @@
+# Core dependencies
+langchain>=0.1.0
+langchain-huggingface>=0.0.3
+langchain-community>=0.0.20
+
+# API Framework
+fastapi>=0.109.0
+uvicorn>=0.27.0
+
+# UI Framework
+streamlit>=1.30.0
+
+# HTTP client
+requests>=2.31.0
+
+# HuggingFace
+huggingface-hub>=0.20.0
+
+# Utilities
+pydantic>=2.5.0
+python-dotenv>=1.0.0
