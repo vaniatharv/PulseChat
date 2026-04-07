@@ -11,6 +11,19 @@ An end-to-end chatbot using LangChain, HuggingFace Inference API, and Streamlit 
 - **JSON Input/Output**: All API communication uses JSON format
 - **Streamlit UI**: Clean and modern chat interface
 
+## Tech Stack
+
+| Category | Technology |
+|---|---|
+| **Language** | Python |
+| **LLM** | Meta Llama 3.1 8B Instruct (via HuggingFace Inference API) |
+| **AI Framework** | LangChain, LangChain-HuggingFace |
+| **Backend API** | FastAPI, Uvicorn |
+| **Frontend UI** | Streamlit |
+| **HTTP Client** | Requests |
+| **Data Validation** | Pydantic |
+| **Environment Config** | python-dotenv |
+
 ## Project Structure
 
 ```
